@@ -1,5 +1,7 @@
 # Digital-Clock--Javascript
 
+**Live site:** [https://dancq.github.io/Digital-Clock--Javascript/](https://dancq.github.io/Digital-Clock--Javascript/)
+
 A JavaScript digital clock dynamically running in real time. <br /> 
 On click, becomes an analog clock. <br/>
 
